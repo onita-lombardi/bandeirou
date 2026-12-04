@@ -1,0 +1,61 @@
+* {
+    border: 0;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-dark-blue: #263746;
+    --color-blue: #426B8A;
+    --color-light-blue: #E8F0F5;
+
+    --color-dark-green: #133724;
+    --color-green: #2B4E39;
+    --color-grenn-secondary: #668B73;
+    --color-green-tertiary: #426650;
+    --color-light-green: #EAF1EB;
+
+    --color-white: #FFFFFF;
+    --color-off-white: #F7F8F5;
+    --color-white-low: #F0F1EE;
+
+    --color-gray: #72787E;
+    --color-gray-secondary: #667580;
+    --color-light-gray: #DEE3EA;
+
+    --color-red: #BA1A1A;
+    --color-light-red: #FFEDEA;
+
+    --font-size-h1: 40px;
+    --font-size-h2: 32px;
+    --font-size-h3: 24px;
+    --font-size-h4: 20px;
+    --font-size-body: 18px;
+    --font-size-body-secondary: 16px;
+    --font-size-label: 14px;
+    --font-size-caption: 12px;
+
+    --font-weight-h1: 700;
+    --font-weight-h2: 700;
+    --font-weight-h3: 600;
+    --font-weight-body: 500;
+    
+    --font-height-h1: 48px;
+    --font-height-h2: 40px;
+    --font-height-h3: 32px;
+    --font-height-h4: 28px;
+    --font-height-h5: 26px;
+    --font-height-body-secondary: 24px;
+    --font-height-label: 20px;
+    --font-height-label-secondary: 18px;
+    --font-height-caption: 16px;
+
+    --font-spacing-h1: -0.5px;
+    --font-spacing-h2: -0.25px;
+    --font-spacing-label: 0.1px;
+    --font-spacing-caption: 0.2px;
+    
+    --font-family-primary: "Poppins", sans-serif;
+    --font-family-secondary: "Nunito", sans-serif;
+}
