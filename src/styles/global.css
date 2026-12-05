@@ -8,7 +8,9 @@
 :root {
     --color-dark-blue: #263746;
     --color-blue: #426B8A;
+    --color-blue-secondary: #1E4A68;
     --color-light-blue: #E8F0F5;
+    --color-light-blue-hover: #D9E6EF;
 
     --color-dark-green: #133724;
     --color-green: #2B4E39;
