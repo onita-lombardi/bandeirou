@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Onita Lombardi">
+    <meta name="description" content="Bandeirou: Teste seus conhecimentos identificando os países pelas suas bandeiras em uma partida de 10 níveis.">
+    <meta name="keywords" content="Bandeiras, bandeira, quiz, países">
+    <title>Bandeirou</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="../assets/images/icon-logo-bandeirou.svg" type="image/x-icon">
+    <link rel="stylesheet" href="../styles/style.css">
+    <script type="module" src="../js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="../assets/images/logo-bandeirou.svg" alt="Logo bandeirou">
+        <button id="btn-how-play" class="btn-how-play btn-typography">
+            <img src="../assets/images/icon-interrogacao.svg" alt="Icone interrogação">
+            Como jogar?
+        </button>
+    </header>
+    <main class="main-section">
+        <div id="container-content" class="initial-page">
+            <div class="container-header-level">
+                <div class="level-informations">
+                    <span class="level-indication">
+                        Nível 
+                        <span id="current-level" class="current-level">1</span>
+                        <span id="total-levels" class="total-levels">/10</span>
+                    </span>
+                    <span class="current-score">
+                        <img src="../assets/images/icon-star.svg" alt="Icone estrela">
+                        <span id="current-score">Pontuação: 0</span>
+                    </span>
+                </div>
+                <progress id="game-progress" value="1" max="10" class="game-progress"></progress>
+            </div>
+          
+            <form action="" id="form-question" class="form-question">
+                <div class="statement-question">
+                    <img id="img-flag" src="https://flagcdn.com/br.svg" alt="Bandeira do país que a capital se chama Brasília" draggable="false">
+                    <h1>Qual país possui esta bandeira?</h1>
+                </div>
+                <div class="container-options">
+                    <div>
+                        <input type="radio" name="countrie" id="option-1" class="input-option" value="argentina">
+                        <label for="option-1" class="option hover-option">
+                            <div>
+                                <span class="letter-option">a</span>
+                                <span class="countrie-option">Argentina</span>
+                            </div>
+                        </label>
+                    </div>
+                    <div>
+                        <input type="radio" name="countrie" id="option-2" class="input-option" value="brasil">
+                        <label for="option-2" class="option hover-option">
+                            <div>
+                                <span class="letter-option">b</span>
+                                <span class="countrie-option">Brasil</span>
+                            </div>
+                        </label>
+                    </div>
+                    <div >
+                        <input type="radio" name="countrie" id="option-3" class="input-option" value="colombia">
+                        <label for="option-3" class="option hover-option">
+                            <div>
+                                <span class="letter-option">c</span>
+                                <span class="countrie-option">Colômbia</span>
+                            </div>
+                        </label>
+                    </div>
+                    <div>
+                        <input type="radio" name="countrie" id="option-4" class="input-option" value="portugal">
+                        <label for="option-4" class="option hover-option">
+                            <div>
+                                <span class="letter-option">d</span>
+                                <span class="countrie-option">Portugal</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+          </form>
+          <div id="container-result-level" class="container-result-level disable">
+            <span  id="result-level" class="result-level">
+                <img src="../assets/images/icon-attention.svg" alt="Ícone de informação">
+                 Quase lá! A resposta correta é 
+                <span id="result-correct">Brasil.</span>
+            </span>
+            <button id="next-level" class="btn-primary btn-typography">
+                Próximo nível
+                <img src="../assets/images/icon-arrow.svg" alt="Ícone seta para direita">
+            </button>
+          </div>
+        </div>
+    </main>
+    <footer>
+            <a href="https://github.com/onita-lombardi" target="_blank" rel="noreferrer noopener nofollow">
+                <img src="../assets/images/icon-github.svg" alt="Ícone GitHub">
+                Desenvolvido por Onita Lombardi
+            </a>
+    </footer>
+</body>
+</html>
