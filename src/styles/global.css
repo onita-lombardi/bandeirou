@@ -27,8 +27,11 @@
     --color-gray-secondary: #667580;
     --color-light-gray: #DEE3EA;
 
+    --color-dark-red: #690005;
     --color-red: #BA1A1A;
     --color-light-red: #FFEDEA;
+
+    --color-shadow: rgba(0, 0, 0, 0.05);
 
     --font-size-h1: 40px;
     --font-size-h2: 32px;
