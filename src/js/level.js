@@ -95,7 +95,7 @@ const preencherNivel = (numArray) => {
     totalLevels.innerText = `/ ${levels.length}`
     currentLevel.innerText = (numArray + 1)
     currentScore.innerText = `Pontuação: ${score}`
-    gameProgress.value = 1
+    gameProgress.value = (numArray + 1)
     gameProgress.max = 10
 
     let level = levels[numArray]
@@ -260,8 +260,6 @@ const nextLevel = () => {
     indexLevel++
     habilitarInputs()
     preencherNivel(indexLevel)
-
-    console.log(indexLevel);
     
     if (indexLevel == (levels.length-1)) {
         btnNextLevel.innerText = 'Finalizar partida'
@@ -289,7 +287,6 @@ option4.addEventListener('change', (e) => {
 btnNextLevel.addEventListener('click', (e) => {
     if (indexLevel < (levels.length - 1)) {
         nextLevel()
-        console.log(indexLevel);
     } else {
         sessionStorage.setItem('scoreFinal', score)
         sessionStorage.setItem('totalLevels', levels.length)
